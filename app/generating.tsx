@@ -14,7 +14,7 @@ import { usePackStore } from '../store/packStore';
 import { EMOJI_EXPRESSIONS } from '../constants/expressions';
 
 const { width } = Dimensions.get('window');
-const STICKER_SIZE = (width - 80) / 4;
+const STICKER_SIZE = (width - 80) / 3;
 
 export default function GeneratingScreen() {
   const { packId } = useLocalSearchParams<{ packId: string }>();

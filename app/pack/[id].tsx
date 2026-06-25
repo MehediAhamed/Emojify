@@ -71,10 +71,10 @@ export default function PackScreen() {
       }
 
       try {
-        await MediaLibrary!.saveToLibraryAsync(sticker.imageUri);
+        await MediaLibrary!.Asset.create(sticker.imageUri);
         Alert.alert('Saved!', `${sticker.label} sticker saved to your photos.`);
-      } catch {
-        Alert.alert('Error', 'Could not save sticker.');
+      } catch (err) {
+        Alert.alert('Error', `Could not save sticker: ${err instanceof Error ? err.message : String(err)}`);
       }
     },
     [mediaPermission, requestMediaPermission]
@@ -117,7 +117,7 @@ export default function PackScreen() {
     for (const sticker of doneStickers) {
       if (sticker.imageUri) {
         try {
-          await MediaLibrary!.saveToLibraryAsync(sticker.imageUri);
+          await MediaLibrary!.Asset.create(sticker.imageUri);
           saved++;
         } catch {
           // continue

@@ -13,7 +13,8 @@
       "infoPlist": {
         "NSCameraUsageDescription": "EmojiPack uses your camera to take photos and create personalized emoji packs.",
         "NSPhotoLibraryAddUsageDescription": "EmojiPack saves your generated emoji stickers to your photo library.",
-        "NSPhotoLibraryUsageDescription": "EmojiPack accesses your photo library to share emoji stickers."
+        "NSPhotoLibraryUsageDescription": "EmojiPack accesses your photo library to share emoji stickers.",
+        "ITSAppUsesNonExemptEncryption": false
       }
     },
     "android": {

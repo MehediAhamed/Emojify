@@ -1,89 +1,53 @@
 import { EmojiExpression } from '../types';
 
+/**
+ * 6 selfie-based emoji expressions.
+ *
+ * [0] natural  — mirrors the emotion already present in the person's face.
+ * [1-5]        — five distinct artistic styles applied to the selfie face.
+ */
 export const EMOJI_EXPRESSIONS: EmojiExpression[] = [
   {
-    id: 'happy',
-    label: 'Happy',
-    emoji: '😊',
+    id: 'natural',
+    label: 'You',
+    emoji: '🪞',
     prompt:
-      'Transform this person into a cute emoji sticker with a big warm smile and happy eyes. Style: flat cartoon vector art, bold outlines, vibrant colors, circular sticker format on white background, expressive and fun.',
+      'Generate a personalised emoji sticker image of the person in this selfie. First detect the emotion they are expressing, then create the sticker reflecting that exact emotion. Preserve their real skin tone, hair colour, hair style, and facial features — this should look like the actual person. Style: flat cartoon vector art, bold outlines, vibrant colours, sticker shape with white border on transparent background.',
   },
   {
-    id: 'laughing',
-    label: 'LOL',
-    emoji: '😂',
+    id: 'anime',
+    label: 'Anime',
+    emoji: '✨',
     prompt:
-      'Transform this person into a cute emoji sticker laughing hysterically with tears of joy. Style: flat cartoon vector art, bold outlines, vibrant colors, circular sticker format on white background.',
+      'Transform this selfie into a Japanese anime-style personalised emoji sticker of this exact person. Give them large expressive anime eyes, clean cel-shading, and anime-typical proportions while keeping their real hair colour, skin tone, and facial structure recognisable. Style: anime/manga illustration, bold ink outlines, vivid flat colours, circular sticker on transparent background.',
   },
   {
-    id: 'love',
-    label: 'Love',
-    emoji: '😍',
+    id: 'pixel',
+    label: 'Pixel',
+    emoji: '👾',
     prompt:
-      'Transform this person into a cute emoji sticker with heart-shaped eyes and a big smile, in love expression. Style: flat cartoon vector art, bold outlines, vibrant colors, circular sticker format on white background.',
+      'Transform this selfie into a retro 8-bit pixel-art emoji sticker of this exact person. Use a limited colour palette that still reflects their real skin tone and hair colour. The face should be clearly pixelated and chunky like a classic video-game sprite. Style: pixel art, 32×32 or 64×64 grid aesthetic, circular sticker on transparent background.',
   },
   {
-    id: 'cool',
-    label: 'Cool',
-    emoji: '😎',
+    id: 'cartoon3d',
+    label: '3D',
+    emoji: '🎬',
     prompt:
-      'Transform this person into a cute emoji sticker wearing stylish sunglasses with a confident smirk. Style: flat cartoon vector art, bold outlines, vibrant colors, circular sticker format on white background.',
+      'Transform this selfie into a 3D Pixar/DreamWorks-style animated emoji sticker of this exact person. Give them soft rounded features, subtle subsurface skin shading, and expressive cartoon eyes while preserving their real hair colour, skin tone, and face shape. Style: CGI 3D render, cinematic lighting, circular sticker on transparent background.',
   },
   {
-    id: 'surprised',
-    label: 'Wow',
-    emoji: '😲',
+    id: 'comic',
+    label: 'Comic',
+    emoji: '💥',
     prompt:
-      'Transform this person into a cute emoji sticker with wide shocked eyes and open mouth in surprise. Style: flat cartoon vector art, bold outlines, vibrant colors, circular sticker format on white background.',
+      'Transform this selfie into a bold comic-book pop-art emoji sticker of this exact person. Use strong halftone dot patterns, thick black ink outlines, and primary-colour fills while keeping their skin tone and hair colour recognisable. Add a small action-word burst (like "POW!" or "WOW!") in the corner. Style: Marvel/DC comic panel art, circular sticker on transparent background.',
   },
   {
-    id: 'thinking',
-    label: 'Hmm',
-    emoji: '🤔',
+    id: 'watercolor',
+    label: 'Paint',
+    emoji: '🎨',
     prompt:
-      'Transform this person into a cute emoji sticker with a thoughtful expression, finger on chin, one eyebrow raised. Style: flat cartoon vector art, bold outlines, vibrant colors, circular sticker format on white background.',
-  },
-  {
-    id: 'sad',
-    label: 'Sad',
-    emoji: '😢',
-    prompt:
-      'Transform this person into a cute emoji sticker with a sad pouty face and a single tear. Style: flat cartoon vector art, bold outlines, vibrant colors, circular sticker format on white background.',
-  },
-  {
-    id: 'angry',
-    label: 'Mad',
-    emoji: '😤',
-    prompt:
-      'Transform this person into a cute emoji sticker looking angry with furrowed brows, steam coming out of ears. Style: flat cartoon vector art, bold outlines, vibrant colors, circular sticker format on white background.',
-  },
-  {
-    id: 'wink',
-    label: 'Wink',
-    emoji: '😉',
-    prompt:
-      'Transform this person into a cute emoji sticker with a playful wink and slight smile. Style: flat cartoon vector art, bold outlines, vibrant colors, circular sticker format on white background.',
-  },
-  {
-    id: 'party',
-    label: 'Party',
-    emoji: '🥳',
-    prompt:
-      'Transform this person into a cute emoji sticker wearing a party hat, confetti flying, celebrating expression. Style: flat cartoon vector art, bold outlines, vibrant colors, circular sticker format on white background.',
-  },
-  {
-    id: 'sleepy',
-    label: 'Sleepy',
-    emoji: '😴',
-    prompt:
-      'Transform this person into a cute emoji sticker with heavy droopy eyes and tiny snore Zs floating. Style: flat cartoon vector art, bold outlines, vibrant colors, circular sticker format on white background.',
-  },
-  {
-    id: 'fire',
-    label: 'Lit 🔥',
-    emoji: '🔥',
-    prompt:
-      'Transform this person into a cute emoji sticker looking super energetic and hyped with fire effects around them. Style: flat cartoon vector art, bold outlines, vibrant colors, circular sticker format on white background.',
+      'Transform this selfie into a soft watercolour-illustration emoji sticker of this exact person. Use loose, flowing brushstrokes, gentle colour bleeds, and a dreamy pastel palette that still matches their real skin tone and hair colour. Style: hand-painted watercolour with visible paper texture, circular sticker on transparent background.',
   },
 ];
 
