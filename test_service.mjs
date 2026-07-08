@@ -5,7 +5,7 @@
 import fs from 'fs';
 import path from 'path';
 
-const API_KEY = 'sk-zuAieRhJ42MXy919LWZZlV6Y00rp3_';
+const API_KEY = '"API_KEY"';
 const BASE_URL = 'https://api.vlm.run/v1';
 const MODEL = 'vlmrun-orion-1:pro';
 const IMAGE_PATH = './m.png';

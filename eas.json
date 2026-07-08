@@ -8,7 +8,7 @@
         "buildType": "apk"
       },
       "env": {
-        "EXPO_PUBLIC_VLMRUN_API_KEY": "sk-zuAieRhJ42MXy919LWZZlV6Y00rp3_",
+        "EXPO_PUBLIC_VLMRUN_API_KEY": ""API_KEY"",
         "EXPO_PUBLIC_VLMRUN_BASE_URL": "https://api.vlm.run/v1"
       }
     },
@@ -20,7 +20,7 @@
         "simulator": false
       },
       "env": {
-        "EXPO_PUBLIC_VLMRUN_API_KEY": "sk-zuAieRhJ42MXy919LWZZlV6Y00rp3_",
+        "EXPO_PUBLIC_VLMRUN_API_KEY": ""API_KEY"",
         "EXPO_PUBLIC_VLMRUN_BASE_URL": "https://api.vlm.run/v1"
       }
     }
